@@ -1,6 +1,6 @@
 # Hi, I'm Md. Imranul Haque 👋
 
-### Software Engineering Student | Aspiring AI/ML Engineer
+### Software Engineering Student | Daffodil International University | Aspiring AI/ML Engineer
 
 Welcome to my GitHub profile!
 
@@ -44,7 +44,7 @@ I'm a Software Engineering student passionate about programming, software develo
 | [Movie Recommender](https://github.com/mr-imran-haq/movie-recommender) | Movie Recommendation System | Python |
 | [Smart Hospital](https://github.com/mr-imran-haq/smart-hospital) | Hospital Management System | Java |
 | [Animated BMW Website](https://github.com/mr-imran-haq/animated-web-) | Interactive BMW Website | HTML, CSS, JavaScript |
-| Smart Parking | Smart Parking Management System | C++ |
+| [Smart Parking](https://github.com/mr-imran-haq/smart-parking) | Smart Parking Management System | C++ |
 
 ## 📫 Connect With Me
 
