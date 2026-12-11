@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Md. Imranul Haque 👋
 
-<!--
-**mr-imran-haq/mr-imran-haq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student | Aspiring AI/ML Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineering student passionate about programming, software development, artificial intelligence, and building practical projects.
+
+## 🚀 About Me
+
+- 🎓 Studying Software Engineering
+- 💻 Interested in Software Development and AI/ML
+- 🧠 Learning Data Structures, Algorithms, and Machine Learning
+- 🔭 Building projects using Python, Java, C++, and JavaScript
+- 🌱 Always learning and exploring new technologies
+- 🎯 Working towards becoming an AI/ML Engineer
+
+## 💻 Technical Skills
+
+**Programming Languages**
+- C
+- C++
+- Java
+- Python
+- JavaScript
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+
+**Tools & Technologies**
+- Git
+- GitHub
+- VS Code
+- SQL
+- SQLite
+
+## 📌 Featured Projects
+
+| Project | Description | Technology |
+|---|---|---|
+| [Chicken Farm](https://github.com/mr-imran-haq/Chicken-Farm) | Online Poultry Farm Management Platform | HTML, CSS, JavaScript |
+| [Movie Recommender](https://github.com/mr-imran-haq/movie-recommender) | Movie Recommendation System | Python |
+| [Smart Hospital](https://github.com/mr-imran-haq/smart-hospital) | Hospital Management System | Java |
+| [Animated BMW Website](https://github.com/mr-imran-haq/animated-web-) | Interactive BMW Website | HTML, CSS, JavaScript |
+| Smart Parking | Smart Parking Management System | C++ |
+
+## 📫 Connect With Me
+
+- GitHub: [@mr-imran-haq](https://github.com/mr-imran-haq)
+
+---
+
+⭐ Thanks for visiting my profile!
