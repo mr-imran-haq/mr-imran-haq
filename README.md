@@ -1,40 +1,35 @@
+# MD Imranul Haque
 
-# Hi, I'm MD Imranul Haque 👋
+**Software Developer & Data Analyst** | Software Engineering student at Daffodil International University (DIU), Bangladesh
 
-### Software Developer | Data Analyst
+Hi, I'm MD Imranul Haque (Imranul Haque). I build software in Python, JavaScript and Java, and use SQL, Pandas, Excel and machine learning to turn data into answers.
 
-Software Engineering student at Daffodil International University (DIU).
+## Links
 
-I enjoy building software applications and working with data to solve real-world problems.
+- Portfolio: https://imranulhaque613.github.io/
+- CV (PDF): https://imranulhaque613.github.io/cv.pdf
+- LinkedIn: https://www.linkedin.com/in/imranul-haque-490a1b436
+- Email: haque.613imran@gmail.com
+- GitHub (portfolio account): https://github.com/imranulhaque613
 
-## About Me
+## Education
 
-- 🎓 Software Engineering Student at DIU
-- 💻 Interested in Software Development
-- 📊 Learning Data Analytics and Data Science
-- 🐍 Working with Python, SQL and JavaScript
-- 🚀 Building practical projects to improve my skills
+- **Software Engineering**, Daffodil International University (ongoing). CGPA 3.75 through semester 4.
+- **HSC**, Shah Makhdum College, Rajshahi. GPA 4.78.
+- **SSC**, Salanga Islamia High School. GPA 5.00.
 
-## Technical Skills
+## Skills
 
-- **Programming:** Python, C, JavaScript
-- **Data Analysis:** NumPy, Pandas, Matplotlib, Seaborn
-- **Database:** MySQL
-- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
+- **Languages:** Python, JavaScript, Java, C, C++, SQL
+- **Web and backend:** HTML, CSS, PostgreSQL, Supabase
+- **Data analysis:** NumPy, Pandas, Matplotlib, Seaborn, Microsoft Excel, Power BI
+- **AI and machine learning:** scikit-learn, recommender systems, Streamlit
+- **Tools:** Git, GitHub
 
-## Featured Projects
+## Projects
 
-Explore my projects on GitHub:
+- **[Chicken Farm](https://github.com/mr-imran-haq/Chicken-Farm)** ([live site](https://mr-imran-haq.github.io/Chicken-Farm/)): online shop and admin dashboard I built for my father's poultry farm. HTML, CSS, JavaScript, Supabase.
+- **[Movie Recommender](https://github.com/mr-imran-haq/movie-recommender)**: hybrid movie recommendation system in Python with TF-IDF, collaborative filtering and matrix factorization.
+- **[Smart Hospital](https://github.com/mr-imran-haq/smart-hospital)**: terminal-based hospital management system in Java with SQLite.
 
-https://github.com/mr-imran-haq
-
-## Connect With Me
-
-- 🌐 Portfolio: https://imranulhaque613.github.io/
-- 💻 GitHub: https://github.com/mr-imran-haq
-- 💻 GitHub: https://github.com/imranulhaque613
-- 💼 LinkedIn: https://www.linkedin.com/in/imranul-haque-490a1b436?utm_source=share_via&utm_content=profile&utm_medium=member_ios
-
-# My Website
-
-🌐 Visit my website: **[https://imranulhaque613.github.io/](https://imranulhaque613.github.io/)**
+More work is in the Repositories tab.
