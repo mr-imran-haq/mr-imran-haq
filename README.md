@@ -1,55 +1,35 @@
-# Hi, I'm Md. Imranul Haque 👋
 
-### Software Engineering Student | Daffodil International University | Aspiring AI/ML Engineer
+# Hi, I'm MD Imranul Haque 👋
 
-Welcome to my GitHub profile!
+### Software Developer | Data Analyst
 
-I'm a Software Engineering student passionate about programming, software development, artificial intelligence, and building practical projects.
+Software Engineering student at Daffodil International University (DIU).
 
-## 🚀 About Me
+I enjoy building software applications and working with data to solve real-world problems.
 
-- 🎓 Studying Software Engineering
-- 💻 Interested in Software Development and AI/ML
-- 🧠 Learning Data Structures, Algorithms, and Machine Learning
-- 🔭 Building projects using Python, Java, C++, and JavaScript
-- 🌱 Always learning and exploring new technologies
-- 🎯 Working towards becoming an AI/ML Engineer
+## About Me
 
-## 💻 Technical Skills
+- 🎓 Software Engineering Student at DIU
+- 💻 Interested in Software Development
+- 📊 Learning Data Analytics and Data Science
+- 🐍 Working with Python, SQL and JavaScript
+- 🚀 Building practical projects to improve my skills
 
-**Programming Languages**
-- C
-- C++
-- Java
-- Python
-- JavaScript
+## Technical Skills
 
-**Web Development**
-- HTML
-- CSS
-- JavaScript
+- **Programming:** Python, C, JavaScript
+- **Data Analysis:** NumPy, Pandas, Matplotlib, Seaborn
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
 
-**Tools & Technologies**
-- Git
-- GitHub
-- VS Code
-- SQL
-- SQLite
+## Featured Projects
 
-## 📌 Featured Projects
+Explore my projects on GitHub:
 
-| Project | Description | Technology |
-|---|---|---|
-| [Chicken Farm](https://github.com/mr-imran-haq/Chicken-Farm) | Online Poultry Farm Management Platform | HTML, CSS, JavaScript |
-| [Movie Recommender](https://github.com/mr-imran-haq/movie-recommender) | Movie Recommendation System | Python |
-| [Smart Hospital](https://github.com/mr-imran-haq/smart-hospital) | Hospital Management System | Java |
-| [Animated BMW Website](https://github.com/mr-imran-haq/animated-web-) | Interactive BMW Website | HTML, CSS, JavaScript |
-| [Smart Parking](https://github.com/mr-imran-haq/smart-parking) | Smart Parking Management System | C++ |
+https://github.com/mr-imran-haq
 
-## 📫 Connect With Me
+## Connect With Me
 
-- GitHub: [@mr-imran-haq](https://github.com/mr-imran-haq)
-
----
-
-⭐ Thanks for visiting my profile!
+- 🌐 Portfolio: https://imranulhaque613.github.io/
+- 💻 GitHub: https://github.com/mr-imran-haq
+- 💼 LinkedIn: [Your LinkedIn Profile URL]
